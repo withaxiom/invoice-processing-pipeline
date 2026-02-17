@@ -1,0 +1,21 @@
+{
+  "invoice": {
+    "vendor_name": null,
+    "vendor_address": null,
+    "invoice_number": "Number:",
+    "invoice_date": null,
+    "due_date": null,
+    "payment_terms": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": "205.50",
+    "currency": null
+  },
+  "flags": [
+    "Missing required field: vendor_name",
+    "Missing required field: invoice_date",
+    "Missing required field: due_date",
+    "Missing required field: subtotal"
+  ]
+}

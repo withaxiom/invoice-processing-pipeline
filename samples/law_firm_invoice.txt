@@ -1,0 +1,23 @@
+Law & Partners LLP
+123 Justice Ave
+Legal District, CA 94107
+
+Invoice No: INV-2026-001
+Date: January 15, 2026
+Due Date: February 14, 2026
+Payment Terms: Net 30
+
+Bill To:
+Acme Corporation
+Attn: Jane Doe
+100 Business Rd
+
+Description                              Quantity    Unit Price    Total
+Legal consultation (Jan 2026)             10         350.00       3500.00
+Contract review and edits                  3         500.00       1500.00
+
+Subtotal:                                              5000.00
+Tax (8.5%):                                             425.00
+Total:                                                 5425.00
+
+Please remit payment to Law & Partners LLP.

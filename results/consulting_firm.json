@@ -1,0 +1,20 @@
+{
+  "invoice": {
+    "vendor_name": null,
+    "vendor_address": null,
+    "invoice_number": "2026-042",
+    "invoice_date": "2026-02-01",
+    "due_date": null,
+    "payment_terms": null,
+    "line_items": [],
+    "subtotal": null,
+    "tax": null,
+    "total": "11500.00",
+    "currency": null
+  },
+  "flags": [
+    "Missing required field: vendor_name",
+    "Missing required field: due_date",
+    "Missing required field: subtotal"
+  ]
+}

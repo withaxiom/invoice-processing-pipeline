@@ -1,0 +1,22 @@
+Summit Strategy Consulting
+45 Market Plaza
+Consulting City, NY 10001
+
+Invoice # 2026-042
+Date: 2026-02-01
+Due Date: 2026-02-15
+Payment Terms: Due on receipt
+
+Billed To:
+Bright Ideas LLC
+55 Innovation Way
+
+Item                                Qty    Unit Price    Line Total
+Project kickoff workshop             1      2500.00       2500.00
+Monthly strategy retainer            2      4500.00       9000.00
+
+Subtotal:                                          11500.00
+Tax:                                                 0.00
+Total:                                            11500.00
+
+Thank you for your business.

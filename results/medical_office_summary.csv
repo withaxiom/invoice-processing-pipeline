@@ -1,0 +1,2 @@
+vendor_name,vendor_address,invoice_number,invoice_date,due_date,payment_terms,subtotal,tax,total,currency
+,,Number:,,,,,,205.50,

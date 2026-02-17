@@ -1,0 +1,7 @@
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;margin:24px;background:#f7fafc;color:#0f172a}
+main{max-width:900px;margin:0 auto}
+.panel{background:#fff;border:1px solid #e6eef6;padding:16px;border-radius:8px;margin-bottom:16px}
+input[type=file]{display:block;margin-bottom:8px}
+button{background:#0ea5a4;color:white;border:none;padding:8px 12px;border-radius:6px;cursor:pointer}
+pre{background:#0b1220;color:#dbeafe;padding:12px;border-radius:6px;white-space:pre-wrap}
+footer{margin-top:12px;color:#475569}

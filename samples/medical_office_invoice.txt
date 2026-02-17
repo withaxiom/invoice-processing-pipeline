@@ -1,0 +1,20 @@
+Green Valley Medical Clinic
+789 Health Blvd
+Green Valley, TX 77002
+
+Invoice Number: GVMC-550
+Invoice Date: 02/05/2026
+Due Date: 03/07/2026
+Payment Terms: Net 30
+
+Patient: John Smith
+
+Service Description                 Qty    Unit Price    Total
+Consultation fee                    1      120.00        120.00
+Blood tests                         1      85.50         85.50
+
+Subtotal:                                     205.50
+Tax:                                            0.00
+Total Amount Due:                              205.50
+
+Please pay via check or online portal.

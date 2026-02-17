@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Invoice Processor Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Invoice Processor (Netlify demo)</h1>
+
+    <section class="panel">
+      <label class="file">
+        <input id="fileInput" type="file" accept="application/pdf" />
+        Choose PDF invoice
+      </label>
+      <div>
+        <button id="processBtn" disabled>Process invoice</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Extracted / Parsed Output</h2>
+      <pre id="output">No output yet.</pre>
+      <div id="actions" style="display:none">
+        <button id="downloadJson">Download JSON</button>
+        <button id="downloadCsv">Download CSVs (zipped)</button>
+      </div>
+    </section>
+
+    <footer>
+      <small>Uses client-side PDF text extraction (PDF.js) and OCR (Tesseract.js) then sends text to Netlify Function for LLM parsing.</small>
+    </footer>
+  </main>
+
+  <!-- PDF.js (text extraction) and Tesseract.js for OCR -->
+  <script src="https://unpkg.com/pdfjs-dist@3.10.1/build/pdf.min.js"></script>
+  <script src="https://unpkg.com/tesseract.js@v4.1.1/dist/tesseract.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
